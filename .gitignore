@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# --- iOS / Xcode ---
+ios/**/xcuserdata/
+ios/**/*.xcuserstate
+ios/**/project.xcworkspace/xcuserdata/
+ios/build/
+ios/DerivedData/
+*.xcscmblueprint
+*.xccheckout
+
+# CocoaPods / SPM (if added later)
+ios/Pods/
+ios/**/.swiftpm/
+
+# --- Android / Gradle ---
+android/.gradle/
+android/build/
+android/app/build/
+android/captures/
+android/local.properties
+android/.externalNativeBuild/
+android/.cxx/
+*.iml
+
+# Android Studio / IntelliJ
+android/.idea/caches/
+android/.idea/libraries/
+android/.idea/modules.xml
+android/.idea/workspace.xml
+android/.idea/navEditor.xml
+android/.idea/assetWizardSettings.xml
+
+# --- Misc ---
+*.log
